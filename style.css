@@ -3,6 +3,9 @@
 *{
   box-sizing: content-box;
 }
+button{
+  cursor: pointer;
+}
 
 .header, .hero-section, .footer{
   background-color: #1F2937;
@@ -112,7 +115,7 @@ ul{
   display: flex;
   height: 250px;
   width: 550px;
-  background-color: #cccfd4;
+  background-color: #6d747d;
  }
 
  .button-signup{
@@ -234,7 +237,6 @@ flex-shrink: 0;
   background-color: #3b82f6;
   border-radius: 15px;
   display: flex;
-  border: 10px solid red;
   flex-direction: row;
   color: white;
   gap: 10px;
@@ -279,3 +281,12 @@ font-size: 14px;
 }
 
 
+/* Footer */
+
+.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #F9FAF8;
+  padding: 25px;
+}
