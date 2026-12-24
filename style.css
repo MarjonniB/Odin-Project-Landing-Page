@@ -214,3 +214,68 @@ width: 85%;
 height: 50%;
 flex-shrink: 0;
 }
+
+
+/* call to action section */
+
+.parent-action{
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+
+}
+
+.child-action-card{
+  background-color: #3b82f6;
+  border-radius: 15px;
+  display: flex;
+  border: 10px solid red;
+  flex-direction: row;
+  color: white;
+  gap: 10px;
+  padding: 20px 0 20px 0;
+
+
+}
+
+
+
+.child-message {
+
+  padding-top: 25px;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.child-message-subtitle{
+padding-bottom: 25px;
+padding-right: 100px;
+font-weight: lighter;
+font-size: 14px;
+}
+
+.child-message, .child-message-subtitle{
+  padding-left: 100px;
+}
+
+.parent-button-signup{
+  display: flex;
+  align-items: center;
+
+ }
+
+ .child-message-button{
+  flex: 1;
+ }
+
+.btn-signup{
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 15px;
+}
+
+
