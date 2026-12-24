@@ -10,6 +10,7 @@
 
 body{
   height: 100vh;
+  overflow: auto;
   font-family: Roboto, sans-serif;
   margin: 0;
   flex-direction: column;
@@ -120,7 +121,6 @@ ul{
  }
 
 .random-info-parent{
-  border: 4px solid red;
   display: flex;
   gap: 20px;
   justify-content: space-around;
@@ -173,3 +173,44 @@ ul{
  
 }
 
+/* Quote section by Thor */
+.parent-quote-section{
+  background-color: #E5E7EB;
+  color: #1F2937;
+  font-weight: 300;
+  font-style: italic;
+  font-size: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-left: 300px;
+  padding-right: 300px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  flex-shrink: 0;
+  
+}
+
+.child-quote{
+  font-weight: 100;
+  
+}
+
+.child-quote-author{
+  align-self: flex-end;
+  font-weight: bold;
+  font-size: 26px;
+  font-style: normal;
+  padding-right: 50px;
+}
+
+
+.parent-quote-author{
+display: flex;
+flex-direction: column;
+gap: 5px;
+width: 85%;
+height: 50%;
+flex-shrink: 0;
+}
