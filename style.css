@@ -19,6 +19,37 @@ body{
   flex-direction: column;
 }
 
+/* header */
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  }
+
+
+.nav-links{
+flex: 1 0;
+}
+
+h1, .logo{
+  color: #F9FAF8;
+  font-size: 24px;
+  
+}
+
+.logo{
+  flex: 1 0;
+  text-align: center;
+}
+
+a{
+  text-decoration-line: none;
+  color: #cccfd4;
+}
+
+
+/* hero section */
 .hero-section h1{
   font-size: 50px;
   text-align: left;
@@ -44,32 +75,6 @@ button{
   font-weight: 400;
 }
 
-.header{
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  }
-
-
-.nav-links{
-flex: 1 0;
-}
-
-h1, .logo{
-  color: #F9FAF8;
-  font-size: 24px;
-  
-}
-
-.logo{
-  flex: 1;
-  text-align: center;
-}
-
-a{
-  text-decoration-line: none;
-  color: #cccfd4;
-}
 
 .hero-content p{
   color: #cccfd4;
@@ -116,6 +121,7 @@ ul{
   height: 250px;
   width: 550px;
   background-color: #6d747d;
+  color: #F9FAF8;
  }
 
  .button-signup{
@@ -123,6 +129,8 @@ ul{
   padding: 0;
  }
 
+
+ /* Some random info section */
 .random-info-parent{
   display: flex;
   gap: 20px;
@@ -148,6 +156,7 @@ ul{
   height: 200px;
   width: 200px;
   border-radius: 15px;
+  
 }
 
 .child-subtext{
@@ -160,6 +169,7 @@ ul{
   color: #6d747d;
 
 }
+
 
 .parent-subtext, .parent-image{
   display: flex;
@@ -187,16 +197,13 @@ ul{
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding-left: 300px;
-  padding-right: 300px;
-  padding-top: 100px;
-  padding-bottom: 100px;
-  flex-shrink: 0;
+  
   
 }
 
 .child-quote{
   font-weight: 100;
+  padding: 10px 10px;
   
 }
 
@@ -206,6 +213,7 @@ ul{
   font-size: 26px;
   font-style: normal;
   padding-right: 50px;
+  
 }
 
 
@@ -213,9 +221,10 @@ ul{
 display: flex;
 flex-direction: column;
 gap: 5px;
-width: 85%;
-height: 50%;
-flex-shrink: 0;
+width: 1000px;
+height: 250px;
+padding: 50px;
+justify-content: center;
 }
 
 
@@ -226,10 +235,9 @@ flex-shrink: 0;
   flex-direction: column;
   align-items: stretch;
   justify-content: center;
-  padding-left: 200px;
-  padding-right: 200px;
-  padding-top: 100px;
-  padding-bottom: 100px;
+  align-items: center;
+  padding: 100px 20px 100px 20px;
+
 
 }
 
@@ -240,8 +248,10 @@ flex-shrink: 0;
   flex-direction: row;
   color: white;
   gap: 10px;
-  padding: 20px 0 20px 0;
-
+  padding: 20px 20px 20px 20px;
+  width: 1000px;
+  height: 100px;
+  justify-content: center;
 
 }
 
@@ -262,7 +272,7 @@ font-size: 14px;
 }
 
 .child-message, .child-message-subtitle{
-  padding-left: 100px;
+  flex: 1;
 }
 
 .parent-button-signup{
