@@ -111,8 +111,8 @@ This project is part of [The Odin Project's Foundations Course](https://www.theo
 - [x] Clean up HTML and CSS
 - [x] Commit final changes
 - [x] Push changes to GitHub
-- [_] Deploy using GitHub Pages
-- [_] Add live preview link to README
+- [x] Deploy using GitHub Pages
+- [x] Add live preview link to README
 
 ---
 
@@ -144,7 +144,7 @@ This project is part of [The Odin Project's Foundations Course](https://www.theo
 
 ## Live Preview
 
-[View Live Website](#)
+[View Live Website](https://marjonnib.github.io/Odin-Project-Landing-Page/)
 
 ## Reflection
 
