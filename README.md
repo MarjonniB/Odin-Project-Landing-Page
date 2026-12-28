@@ -50,69 +50,69 @@ This project is part of [The Odin Project's Foundations Course](https://www.theo
 
 ### 1. Project Setup
 
-- [ ] Create GitHub repository
-- [ ] Clone repository locally
-- [ ] Create `index.html`
-- [ ] Create `styles.css`
-- [ ] Link external stylesheet
-- [ ] Set up Roboto font
-- [ ] Review design reference image
+- [x] Create GitHub repository
+- [x] Clone repository locally
+- [x] Create `index.html`
+- [x] Create `styles.css`
+- [x] Link external stylesheet
+- [x] Set up Roboto font
+- [x] Review design reference image
 
 ### 2. Header and Hero Section
 
-- [ ] Create HTML structure
-- [ ] Add header logo
-- [ ] Add navigation links
-- [ ] Add hero main text
-- [ ] Add hero secondary text
-- [ ] Add sign-up button
-- [ ] Add hero image or placeholder
-- [ ] Apply CSS styling
-- [ ] Implement Flexbox layout
+- [x] Create HTML structure
+- [x] Add header logo
+- [x] Add navigation links
+- [x] Add hero main text
+- [x] Add hero secondary text
+- [x] Add sign-up button
+- [x] Add hero image or placeholder
+- [x] Apply CSS styling
+- [x] Implement Flexbox layout
 
 ### 3. Information Section
 
-- [ ] Create HTML structure
-- [ ] Add information heading
-- [ ] Add four illustration placeholders
-- [ ] Add supporting text
-- [ ] Apply CSS styling
-- [ ] Implement Flexbox layout
+- [x] Create HTML structure
+- [x] Add information heading
+- [x] Add four illustration placeholders
+- [x] Add supporting text
+- [x] Apply CSS styling
+- [x] Implement Flexbox layout
 
 ### 4. Quote Section
 
-- [ ] Create HTML structure
-- [ ] Add quote text
-- [ ] Add quote attribution
-- [ ] Apply CSS styling
-- [ ] Implement Flexbox layout
+- [x] Create HTML structure
+- [x] Add quote text
+- [x] Add quote attribution
+- [x] Apply CSS styling
+- [x] Implement Flexbox layout
 
 ### 5. Call to Action Section
 
-- [ ] Create HTML structure
-- [ ] Add heading
-- [ ] Add supporting text
-- [ ] Add sign-up button
-- [ ] Apply CSS styling
-- [ ] Implement Flexbox layout
+- [x] Create HTML structure
+- [x] Add heading
+- [x] Add supporting text
+- [x] Add sign-up button
+- [x] Apply CSS styling
+- [x] Implement Flexbox layout
 
 ### 6. Footer
 
-- [ ] Create HTML structure
-- [ ] Add copyright information
-- [ ] Apply CSS styling
-- [ ] Center footer content
+- [x] Create HTML structure
+- [x] Add copyright information
+- [x] Apply CSS styling
+- [x] Center footer content
 
 ### 7. Final Review and Deployment
 
-- [ ] Compare completed website against reference image
-- [ ] Review spacing and alignment
-- [ ] Verify fonts and colors
-- [ ] Clean up HTML and CSS
-- [ ] Commit final changes
-- [ ] Push changes to GitHub
-- [ ] Deploy using GitHub Pages
-- [ ] Add live preview link to README
+- [x] Compare completed website against reference image
+- [x] Review spacing and alignment
+- [x] Verify fonts and colors
+- [x] Clean up HTML and CSS
+- [x] Commit final changes
+- [x] Push changes to GitHub
+- [_] Deploy using GitHub Pages
+- [_] Add live preview link to README
 
 ---
 
@@ -150,15 +150,15 @@ This project is part of [The Odin Project's Foundations Course](https://www.theo
 
 ### What I Learned
 
-_To be completed upon finishing the project._
+_Learned more on how to understand the mental model of Flexbox and nesting containers_
 
 ### Challenges I Encountered
 
-_To be completed upon finishing the project._
+_To clearly understand how content in a container is adjusted and placed where I wanted it to be. I had to reference various resources, MDN, YouTube, W3, etc. Then I understood what I was missing to understand, nesting._
 
 ### What I Would Improve
 
-_To be completed upon finishing the project._
+_Layouts in general. More practice to place content inside containers. Also, learn how to trust flexbox more than forcing widths and heights._
 
 ---
 
